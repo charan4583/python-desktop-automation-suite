@@ -1,0 +1,13 @@
+[project]
+name = "python-desktop-automation-suite"
+version = "0.1.0"
+description = "Cross-platform Python Desktop Automation & GUI Utilities Suite"
+requires-python = ">=3.14"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-v"
+markers = [
+    "gui: requires a live Tkinter window/display session",
+]
